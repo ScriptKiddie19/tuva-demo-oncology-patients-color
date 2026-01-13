@@ -1,0 +1,12 @@
+code_start,code_end,cancer_type
+C00,C14,Head and Neck
+C15,C26,Digestive
+C30,C39,Respiratory
+C43,C44,Skin
+C50,C50,Breast
+C51,C58,Female Genital
+C60,C63,Male Genital
+C64,C68,Urinary
+C69,C72,Brain and CNS
+C73,C75,Endocrine
+C81,C96,Blood Cancer

@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: core
+    tables:
+      - name: pharmacy_claim
+      - name: medical_claim
+      - name: condition
+      - name: patient

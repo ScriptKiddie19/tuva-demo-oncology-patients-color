@@ -29,6 +29,17 @@ clean-targets:
   - "target"
   - "dbt_packages"
 
+models:
+  tuva-demo:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: view
+      +schema: intermediate
+    marts:
+      +materialized: table
+      +schema: marts
 seeds:
   the_tuva_project_demo:
     appointment:
